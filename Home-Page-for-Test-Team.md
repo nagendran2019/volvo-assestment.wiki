@@ -1,4 +1,4 @@
-# Welcome to the volvo-assestment wiki(documentation)!.
+# Welcome to the volvo-assestment wiki (documentation)!.
 
 Right panel has wikis listed and below too-
 
