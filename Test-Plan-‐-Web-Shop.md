@@ -1,4 +1,4 @@
-# **Test Plan - Web Shop (Sauce Demo)**
+# **Test Plan - Web Shop (volvo assestment)**
 ## Prepared by: Nagendra Nath
 
 **1. Introduction**
