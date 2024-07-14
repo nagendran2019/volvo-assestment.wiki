@@ -2,12 +2,12 @@
 ## Prepared by: Nagendra Nath
 
 **1. Introduction**
-•	Objective: The objective of this test plan is to ensure the quality and stability of the user journey flows on Web shop through automated testing.
+•	Objective: The objective of this test plan is to ensure the quality and stability of the user journey flows on Web shop through automated testing for the web shop - www.saucedemo.com .
 •	Scope: This test plan covers the automated testing of user journey flows using Radish BDD, Python, Selenium, and generating test report in html using jinja2 template.
 
 **2. Testing Resources**
   • QA Engineer: Nagendra Nath
-  • Role: QA Engineer 2 
+  • Test Site- www.saucedemo.com .
 
 **3. Scope of Testing**
   • In scope: Login feature, Cart feature, Logout feature
